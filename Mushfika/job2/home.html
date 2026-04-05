@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="a.css">
+</head>
+
+<body>
+    <!-- navbar start  -->
+
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#"><img src="asset/logo.jfif" alt=""></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav  ms-auto  ">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="home.html">Home </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="product.html">Product page </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About Us</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact Us</a>
+                    </li>
+
+
+
+                </ul>
+                <form class="d-flex" role="search">
+
+                    <button class="btn btn-outline-success" type="submit">Log In</button>
+
+                </form>
+            </div>
+        </div>
+    </nav>
+    <!-- navbar end -->
+    <section class="hero">
+        <h1 class=" ">Blooming Oasis </h1>
+        <p>Find your perfect plant companion</p>
+        <a href="#" class="btn btn-success">Start Quiz</a>
+    </section>
+
+    <!--  QUIZ -->
+    <section id="quiz" class="container my-5">
+        <h2 class="section-title text-danger">Plant Matchmaker 🌱</h2>
+
+        <div class="card p-4 shadow">
+            <div class="mb-3">
+                <label>Sunlight:</label>
+                <select id="sunlight" class="form-select">
+                    <option value="low">Low Light</option>
+                    <option value="medium">Partial Shade</option>
+                    <option value="high">Full Sun</option>
+                </select>
+            </div>
+
+            <div class="mb-3">
+                <label>Care Level:</label>
+                <select id="care" class="form-select">
+                    <option value="easy">Beginner</option>
+                    <option value="medium">Intermediate</option>
+                    <option value="hard">Expert</option>
+                </select>
+            </div>
+
+            <div class="mb-3">
+                <label>Pet Friendly?</label>
+                <select id="pet" class="form-select">
+                    <option value="yes">Yes</option>
+                    <option value="no">No</option>
+                </select>
+            </div>
+
+            <button class="btn btn-success" onclick="recommendPlant()">Find My Plant</button>
+
+            <h4 class="mt-3" id="result"></h4>
+        </div>
+    </section>
+
+    <!-- COLLAGE -->
+    <section class="container">
+        <h2 class="section-title">Explore Our Plants </h2>
+        <div class="w">
+            <div class="card" style="width: 18rem;">
+            <img src="asset/p2.jpg" class="card-img-top" alt="...">
+             
+            
+           </div>
+            <div class="card" style="width: 18rem;">
+            <img src="asset/p3.jpg" class="card-img-top" alt="...">
+             
+            
+           </div>
+            <div class="card" style="width: 18rem;">
+            <img src="asset/p4.jpg" class="card-img-top" alt="...">
+             
+            
+           </div>
+           </div>
+            <div class="card" style="width: 18rem;">
+            <img src="asset/p5.jpg" class="card-img-top" alt="...">
+             
+            
+           </div>
+        </div>
+        
+    </section>
+
+    <!-- 🪴 POPULAR HOUSEPLANTS -->
+    <section class="container">
+        <h2 class="section-title">Popular Houseplants 🪴</h2>
+        <div class="row text-center">
+            <div class="col-md-3">Snake Plant</div>
+            <div class="col-md-3">Monstera</div>
+            <div class="col-md-3">Peace Lily</div>
+            <div class="col-md-3">Spider Plant</div>
+        </div>
+    </section>
+
+    <!-- CURATED COLLECTIONS -->
+    <section class="container">
+        <h2 class="section-title">Curated Collections </h2>
+        <div class="row text-center">
+            <div class="col-md-4">Beginner Friendly Set</div>
+            <div class="col-md-4">Pet Safe Plants</div>
+            <div class="col-md-4">Low Light Bundle</div>
+        </div>
+    </section>
+
+    <!--  CARE GUIDES -->
+    <section class="container">
+        <h2 class="section-title">Plant Care Guides 📘</h2>
+        <ul class="list-group">
+            <li class="list-group-item">How to Water Plants Properly</li>
+            <li class="list-group-item">Best Indoor Lighting Tips</li>
+            <li class="list-group-item">Common Plant Problems & Fixes</li>
+        </ul>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="container my-5">
+        <h2 class="section-title">About Blooming Oasis 🌼</h2>
+        <p class="text-center">
+            Blooming Oasis is your go-to destination for discovering, caring for, and enjoying beautiful indoor plants.
+            Whether you're a beginner or plant enthusiast, we help you grow your indoor jungle effortlessly.
+        </p>
+    </section>
+    <!-- footer start -->
+    <footer>
+        <p class="text-center text-md-start">
+            © 2026 Copyright:
+            <a href="#" class="text-warning text-decoration-none"> <span id="demo"></span>mushfika.com</a>
+        </p>
+       
+    </footer>
+    <!-- footer end -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+
+
+<script src="main.js"></script>
+</body>
+
+</html>
